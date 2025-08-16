@@ -22,7 +22,7 @@ const logearse = async (req, res) => {
     }
 
     if (data.length === 0) {
-      return res.status(401).json({ error: "Usuario no encontrado" });
+      return res.status(401).json({ error: "Usuario o contraseña incorrecto" });
     }
 
     const user = data[0];
